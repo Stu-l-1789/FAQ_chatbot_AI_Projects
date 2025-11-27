@@ -1,0 +1,55 @@
+{
+  "faqs": [
+    {
+      "question": "What is cybersecurity?",
+      "answer": "Cybersecurity is the practice of protecting systems and networks from cyber attacks."
+    },
+    {
+      "question": "What is phishing?",
+      "answer": "Phishing is a method used by attackers to trick users into revealing personal information."
+    },
+    {
+      "question": "What is a firewall?",
+      "answer": "A firewall monitors and filters incoming and outgoing network traffic."
+    },
+
+    {
+      "question": "What is artificial intelligence?",
+      "answer": "Artificial intelligence is a field of computer science that creates smart systems capable of performing tasks that typically require human intelligence."
+    },
+    {
+      "question": "What is machine learning?",
+      "answer": "Machine learning is a subset of AI that enables machines to learn from data and improve over time."
+    },
+    {
+      "question": "What is deep learning?",
+      "answer": "Deep learning is a type of machine learning using neural networks with many layers."
+    },
+
+    {
+      "question": "What is Python used for?",
+      "answer": "Python is used for web development, AI, automation, data science, and more."
+    },
+    {
+      "question": "What is Java used for?",
+      "answer": "Java is used to build enterprise applications, Android apps, and backend systems."
+    },
+    {
+      "question": "What is an IDE?",
+      "answer": "An IDE is a software application that provides tools for coding, debugging, and testing."
+    },
+
+    {
+      "question": "How can I improve my coding skills?",
+      "answer": "Practice regularly, build projects, and solve problems on platforms like LeetCode or HackerRank."
+    },
+    {
+      "question": "How can I prepare for placements?",
+      "answer": "Focus on coding, aptitude, resume building, and core subject knowledge."
+    },
+    {
+      "question": "What is an internship?",
+      "answer": "An internship is practical work experience that helps you learn industry skills."
+    }
+  ]
+}
